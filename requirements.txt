@@ -1,0 +1,10 @@
+torch>=2.2
+torchvision>=0.17
+streamlit>=1.48
+pandas>=2.0
+numpy>=1.26
+scikit-learn>=1.4
+Pillow>=10.0
+opencv-python-headless>=4.9,<5
+matplotlib>=3.8
+kaggle>=1.6

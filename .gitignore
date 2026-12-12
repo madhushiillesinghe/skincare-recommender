@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/skin_images/
+data/cosmetics.csv
+models/*.pt
+models/*.png
+models/*.json

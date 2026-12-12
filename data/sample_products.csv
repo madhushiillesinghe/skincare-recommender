@@ -1,0 +1,27 @@
+Label,Brand,Name,Price,Rank,Ingredients,Combination,Dry,Normal,Oily,Sensitive
+Cleanser,Sample Brand,Gentle Cream Cleanser,14,4.5,"Water, Glycerin, Cetearyl Alcohol, Ceramide NP, Ceramide AP, Sodium Hyaluronate, Cholesterol, Panthenol, Allantoin, Phenoxyethanol",1,1,1,0,1
+Cleanser,Sample Brand,Oil Control Gel Cleanser,12,4.3,"Water, Sodium Cocoyl Glycinate, Glycerin, Salicylic Acid, Niacinamide, Zinc PCA, Camellia Sinensis Leaf Extract, Phenoxyethanol",1,0,1,1,0
+Cleanser,Sample Brand,Hydrating Milky Cleanser,16,4.4,"Water, Glycerin, Squalane, Butyrospermum Parkii (Shea) Butter, Avena Sativa (Oat) Kernel Extract, Panthenol, Sodium Benzoate",0,1,1,0,1
+Cleanser,Sample Brand,Balancing Foam Cleanser,13,4.1,"Water, Glycerin, Sodium Lauroyl Sarcosinate, Niacinamide, Centella Asiatica Extract, Sodium Hyaluronate, Fragrance",1,0,1,1,0
+Cleanser,Sample Brand,Calming Micellar Water,11,4.2,"Water, Glycerin, Poloxamer 184, Allantoin, Bisabolol, Panthenol, Madecassoside",1,1,1,1,1
+Treatment,Sample Brand,Niacinamide 10% + Zinc Serum,9,4.4,"Water, Niacinamide, Zinc PCA, Glycerin, Sodium Hyaluronate, Tamarindus Indica Seed Gum, Phenoxyethanol",1,0,1,1,0
+Treatment,Sample Brand,Hyaluronic Hydration Serum,15,4.6,"Water, Sodium Hyaluronate, Glycerin, Panthenol, Ceramide NP, Allantoin, Phenoxyethanol",1,1,1,1,1
+Treatment,Sample Brand,Vitamin C Brightening Serum,24,4.3,"Water, Ascorbic Acid, Ferulic Acid, Tocopherol, Glycyrrhiza Glabra (Licorice) Root Extract, Glycerin, Alcohol Denat",1,0,1,1,0
+Treatment,Sample Brand,BHA 2% Exfoliating Liquid,19,4.5,"Water, Salicylic Acid, Butylene Glycol, Camellia Sinensis Leaf Extract, Methylpropanediol, Sodium Hydroxide",1,0,1,1,0
+Treatment,Sample Brand,Gentle Retinol 0.2% Serum,28,4.2,"Water, Squalane, Retinol, Bakuchiol, Ceramide NP, Panthenol, Tocopherol, Phenoxyethanol",1,1,1,1,0
+Treatment,Sample Brand,Centella Soothing Ampoule,18,4.5,"Centella Asiatica Extract, Water, Glycerin, Madecassoside, Allantoin, Panthenol, Sodium Hyaluronate",1,1,1,1,1
+Treatment,Sample Brand,Alpha Arbutin Spot Serum,14,4.1,"Water, Alpha-Arbutin, Niacinamide, Tranexamic Acid, Sodium Hyaluronate, Glycerin, Phenoxyethanol",1,1,1,1,0
+Moisturizer,Sample Brand,Barrier Repair Rich Cream,22,4.7,"Water, Glycerin, Ceramide NP, Ceramide AP, Cholesterol, Squalane, Butyrospermum Parkii (Shea) Butter, Panthenol, Sodium Hyaluronate",0,1,1,0,1
+Moisturizer,Sample Brand,Oil-Free Water Gel,19,4.4,"Water, Glycerin, Niacinamide, Sodium Hyaluronate, Camellia Sinensis Leaf Extract, Zinc PCA, Phenoxyethanol",1,0,1,1,0
+Moisturizer,Sample Brand,Daily Balance Lotion,17,4.3,"Water, Glycerin, Squalane, Niacinamide, Sodium Hyaluronate, Ceramide NP, Allantoin",1,1,1,1,1
+Moisturizer,Sample Brand,Coconut Glow Cream,21,3.9,"Water, Cocos Nucifera (Coconut) Oil, Theobroma Cacao (Cocoa) Seed Butter, Glycerin, Fragrance, Limonene",0,1,1,0,0
+Moisturizer,Sample Brand,Peptide Firming Cream,32,4.3,"Water, Glycerin, Palmitoyl Tripeptide-1, Adenosine, Ceramide NP, Squalane, Sodium Hyaluronate",1,1,1,0,0
+Moisturizer,Sample Brand,Oat Calm Moisturizer,16,4.5,"Water, Avena Sativa (Oat) Kernel Extract, Glycerin, Panthenol, Bisabolol, Ceramide NP, Allantoin",1,1,1,0,1
+Sun protect,Sample Brand,Mineral Sunscreen SPF 50,20,4.4,"Zinc Oxide, Titanium Dioxide, Water, Glycerin, Niacinamide, Allantoin, Tocopherol",1,1,1,1,1
+Sun protect,Sample Brand,Matte Fluid Sunscreen SPF 50,18,4.3,"Water, Homosalate, Octocrylene, Avobenzone, Silica, Niacinamide, Alcohol Denat",1,0,1,1,0
+Sun protect,Sample Brand,Hydrating Sun Cream SPF 30,17,4.2,"Water, Zinc Oxide, Glycerin, Sodium Hyaluronate, Squalane, Ceramide NP",0,1,1,0,1
+Eye cream,Sample Brand,Caffeine Eye Gel,15,4.0,"Water, Caffeine, Glycerin, Sodium Hyaluronate, Panthenol, Allantoin",1,1,1,1,1
+Eye cream,Sample Brand,Retinol Eye Cream,26,4.1,"Water, Glycerin, Retinol, Palmitoyl Tripeptide-1, Squalane, Ceramide NP",1,1,1,0,0
+Face Mask,Sample Brand,Kaolin Clay Pore Mask,14,4.3,"Kaolin, Bentonite, Water, Glycerin, Niacinamide, Salicylic Acid, Charcoal Powder",1,0,1,1,0
+Face Mask,Sample Brand,Overnight Hydrating Mask,20,4.5,"Water, Glycerin, Sodium Hyaluronate, Ceramide NP, Squalane, Panthenol, Allantoin",0,1,1,0,1
+Face Mask,Sample Brand,Glow AHA Mask,22,4.0,"Water, Glycolic Acid, Lactic Acid, Papain, Glycerin, Aloe Barbadensis Leaf Juice, Fragrance",1,0,1,1,0
